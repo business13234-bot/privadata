@@ -13,25 +13,35 @@
 <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
 
 <h1>Privacy Policy</h1>
-<p class="lead">Last updated: 18 December 2026</p>
+<p class="lead">Last updated: 22 December 2026</p>
 
-<p>This policy explains what the PrivaData Android app ("PrivaData", "the app") does with your information. In short: what you save stays on your phone and, if you choose, in your own Google Drive. The app shows an ad from Google AdMob when you open it; Google receives some device information to do that (section 5), but never anything from your vault. If you join the invite program, a small invite server keeps coded numbers only, so it can count invites fairly (section 6). Nothing in your vault is ever sent to us.</p>
+<p>This policy explains what the PrivaData Android app ("PrivaData", "the app") does with your information. In short: what you save stays on your phone and, if you choose, in your own Google Drive. The app shows an ad from Google AdMob when you open it; Google receives some device information to do that (section 6), but never anything from your vault. If you join the invite program, a small invite server keeps coded numbers only, so it can count invites fairly (section 7). Nothing in your vault is ever sent to us.</p>
 
 <h2>1. Data you store in the app</h2>
-<p>Passwords, cards, bank details, notes, IDs, Wi-Fi details, photos, videos, audio and files you add are stored on your device, encrypted with AES-256-GCM, and leave it only if you turn on backup or export them yourself. The encryption key is kept in the Android Keystore. We cannot see this data.</p>
+<p>Passwords, cards, bank details, notes, IDs, Wi-Fi details, photos, videos, audio and files you add are stored on your device, encrypted with AES-256-GCM, and leave it only if you turn on backup, fill a login in another app or website, or export them yourself. The encryption key is kept in the Android Keystore. We cannot see this data. Deleted items stay encrypted in Recently deleted for 30 days, so you can put them back, and are then deleted for good; you can also delete them for good right away.</p>
 
 <h2>2. Google Sign-In</h2>
 <p>When you sign in with Google, the app receives your basic Google account details from Google and uses your name and email address. These are used only inside the app to show which account is in use and to choose where backups go. They are not sent to us.</p>
 
 <h2>3. Google Drive backup (optional)</h2>
-<p>If you turn on backup, the app asks Google for the <code>drive.appdata</code> permission. This lets the app read and write <b>only its own hidden app folder</b> in your Google Drive; it cannot see any of your other Drive files. The backup is uploaded in encrypted form, protected by a backup password that only you know. Neither Google nor we can read the backup without that password.</p>
-<p>If you link a recovery Gmail, the same encrypted backup is also copied to that account's hidden app folder so you can restore with it. Removing the recovery Gmail in the app also deletes that copy. If the deletion fails, for example because you are offline, the app tells you and the copy stays until you delete it as described in section 9.</p>
+<p>If you turn on backup, the app asks Google for the <code>drive.appdata</code> permission. This lets the app read and write <b>only its own hidden app folder</b> in your Google Drive; it cannot see any of your other Drive files. If you leave the app before a backup is complete, it can continue in the background. The backup is uploaded in encrypted form, protected by a backup password that only you know. Neither Google nor we can read the backup without that password.</p>
+<p>If you link a recovery Gmail, the same encrypted backup is also copied to that account's hidden app folder so you can restore with it. Removing the recovery Gmail in the app also deletes that copy. If the deletion fails, for example because you are offline, the app tells you and keeps the Gmail linked so you can try again; if you unlink it anyway, the copy stays until you delete it as described in section 10.</p>
 
 <h2>4. Website logos and exported files</h2>
 <p>If you turn on Website logos, to show a logo next to a saved password or link, the app connects over HTTPS to that website, which it identifies from the web address or title you saved, and to any address the site gives for its icon. As with any web visit, those servers can see your IP address and that a request was made. Your usernames, passwords and other saved details are not sent. Logos are kept encrypted on your device. This is off by default and happens only if you turn it on in Security → Website logos; you can turn it off again at any time.</p>
 <p>If you export a photo, video or file from the vault, the app saves an unencrypted copy to your phone's shared storage, in a PrivaData folder. Links you open are handled by your browser or another app.</p>
 
-<h2>5. Ads</h2>
+<h2>5. Autofill, scanner, password check and reminders</h2>
+<p>These are used only when you turn them on or open them:</p>
+<ul>
+<li><b>Autofill.</b> If you choose PrivaData as your phone's autofill service, Android tells the app which app or website is asking for a login and which text boxes it has. The app uses this only on your phone, to offer the right login. A login is filled in only after you unlock the vault and pick it, and a new login is saved only when you tap Save in the question Android shows. If the password of a saved login changed, the old one stays in Recently deleted for 30 days. Nothing about the apps and websites you use is sent to us or anyone else.</li>
+<li><b>Document and QR code scanner.</b> Scanning uses Google's ML Kit scanners, which are part of Google Play services. The pictures are processed on your phone and are not sent to us; the app then stores the pages encrypted in your vault. Google may receive technical information about the use of the scanner, such as device information and performance figures.</li>
+<li><b>Check for leaked passwords.</b> When you tap this button, the app compares your passwords with the public list of the service Have I Been Pwned. Your passwords are not sent. For each password, only the first 5 of the 40 characters of a one-way code (SHA-1) are sent, which cannot identify the password; the comparison is made on your phone. The service sees your IP address, as with any web request.</li>
+<li><b>2FA codes and imported passwords</b> are handled on your phone only and stored encrypted in the vault.</li>
+<li><b>Expiry reminders.</b> The app checks the dates of your cards and documents on your phone and shows a notification that does not say which item it is about.</li>
+</ul>
+
+<h2>6. Ads</h2>
 <p>The app can show a full-screen ad when it is opened. Ads come from Google AdMob. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK may collect and share with Google and its advertising partners:</p>
 <ul>
 <li>your device's advertising ID and other device or app identifiers;</li>
@@ -42,7 +52,7 @@
 <p>Nothing you save in the vault, no file, and neither your name nor your email address is given to the ads. Where the law requires it, for example in the European Economic Area, the UK and Switzerland, you are asked for your choice first, and you can change it later in Settings → Ad privacy choices.</p>
 <p>You can reset or delete your advertising ID in your phone's settings (Settings → Google → Ads, or Privacy → Ads). Google explains how it uses this information at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>, and its privacy policy is at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 
-<h2>6. Invite program (30 days without ads)</h2>
+<h2>7. Invite program (30 days without ads)</h2>
 <p>There is nothing to buy in PrivaData. Instead, if 10 friends join with your invite link, you get 30 days of Premium with no ads. To count invites fairly, the app talks to our invite server, which runs on Cloudflare. It is used only when you open Invite friends, when you sign in, and when a friend's invite is counted. It keeps:</p>
 <ul>
 <li>a coded form of your Google account ID (a keyed one-way hash, not your email or name), your invite code, how many friends joined and until when Premium is on;</li>
@@ -50,25 +60,25 @@
 <li>when you are counted for a friend: which coded account invited you, and when.</li>
 </ul>
 <p>When a friend's invite is counted, the app asks Google Play Integrity to confirm that it is a real phone running PrivaData from Google Play; emulators and modified phones are not counted. Google receives information about the device and app to give that answer. If you were invited through a Google Play link, Google Play tells the app the invite code when it is first opened (Install Referrer).</p>
-<p>Your inviter sees only a number, never your name or email, and you never see theirs. Nothing in your vault is ever sent. This data is used only for the invite program and fraud prevention, never for ads, and is not sold or shared. You can delete it at any time in Invite friends → Delete my invite data; the coded phone ID is kept only to stop the same phone being counted again.</p>
+<p>Your inviter sees only a number, never your name or email, and you never see theirs. Nothing in your vault is ever sent. This data is used only for the invite program and fraud prevention, never for ads, and is not sold or shared. You can delete it at any time in Invite friends → Delete my invite data; your invite code, sign-ins and Premium are then deleted. Only coded numbers stay, which show that this account and phone took part before and when, so that deleting the data cannot be used to be counted again. They cannot be turned back into your name, email or account ID.</p>
 
-<h2>7. What we do not do</h2>
+<h2>8. What we do not do</h2>
 <ul>
 <li>We do not read, sell or share what you save in the vault.</li>
 <li>We do not use your Google account data, your invite data or your vault for advertising.</li>
 <li>No access to Google data beyond what is described above.</li>
 </ul>
 
-<h2>8. Use of Google user data</h2>
+<h2>9. Use of Google user data</h2>
 <p>PrivaData's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-<h2>9. Deleting your data</h2>
-<p>Uninstalling the app or signing out deletes the vault from the device. Invite data is deleted with Invite friends → Delete my invite data (section 6). Files you exported stay on your phone until you delete them. Turning backup off or uninstalling does not delete an existing backup. To delete it, open Google Drive on the web, go to Settings → Manage apps, and choose to delete PrivaData's hidden app data. You can also revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h2>10. Deleting your data</h2>
+<p>Uninstalling the app or signing out deletes the vault from the device. Invite data is deleted with Invite friends → Delete my invite data (section 7). Files you exported stay on your phone until you delete them. Turning backup off or uninstalling does not delete an existing backup. To delete it, open Google Drive on the web, go to Settings → Manage apps, and choose to delete PrivaData's hidden app data. You can also revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>PrivaData is not directed at children under 13.</p>
 
-<h2>11. Changes and contact</h2>
+<h2>12. Changes and contact</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date. For questions, use the support email shown on the app's Google sign-in screen or its Google Play listing.</p>
 
 <footer>© 2026 PrivaData · <a href="./">Home</a> · <a href="terms.html">Terms of Service</a></footer>
